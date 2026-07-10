@@ -1,6 +1,6 @@
 import { useNavigate } from "react-router-dom";
-import loginImage from "../assets/register_login_image.png";
-import { useAuth } from "../context/AuthContext";
+import registerImage from "../../assets/register_login_image.png";
+import { useAuth } from "../../context/AuthContext";
 import {
   FaUser,
   FaEnvelope,
@@ -85,7 +85,7 @@ function Register() {
               </div>
               <div className="mt-8 flex justify-center lg:justify-start overflow-hidden rounded-3xl">
                 <img
-                  src={loginImage}
+                  src={registerImage}
                   alt="QueueSmart register"
                   className="w-full max-w-[560px] object-contain mix-blend-multiply opacity-95"
                 />

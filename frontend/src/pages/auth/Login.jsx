@@ -1,6 +1,6 @@
 import { useNavigate, useSearchParams } from "react-router-dom";
-import loginImage from "../assets/register_login_image.png";
-import { useAuth } from "../context/AuthContext";
+import loginImage from "../../assets/register_login_image.png";
+import { useAuth } from "../../context/AuthContext";
 import {
   FaUser,
   FaEnvelope,
