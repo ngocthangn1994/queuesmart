@@ -54,10 +54,6 @@ function Register() {
       navigate("/dashboard");
     }
   }
-  function handleSubmit(e) {
-    e.preventDefault();
-    navigate("/login");
-  }
 
   return (
     <main className="min-h-screen flex justify-center py-5 bg-white-50">
